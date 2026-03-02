@@ -264,6 +264,7 @@ mongoose
       events.once("run", () => {
         startBot(3, commonDB, tempDB);
         setTimeout(() => startBot(2, commonDB, tempDB), 3000);
+        setTimeout(() => startBot(0, commonDB, tempDB), 4000);
         setTimeout(() => startBot(4, commonDB, tempDB), 2000);
       });
       // const users = await User.find({ gouni_password: null });
