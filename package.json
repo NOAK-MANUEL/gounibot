@@ -1,0 +1,17 @@
+{
+  "name": "gobotbackend",
+  "version": "1.0.0",
+  "description": "A bot design to automate hostel booking",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mongoose": "^8.16.5",
+    "puppeteer": "^24.15.0",
+    "resend": "^6.5.0"
+  }
+}
